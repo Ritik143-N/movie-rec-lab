@@ -1,0 +1,14 @@
+venv
+ml-100k.zip
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints
+.env
+.vscode/
+.idea/
+*.log
+*.sqlite3
+*.db
+*.bak
+data
